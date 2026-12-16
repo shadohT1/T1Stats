@@ -1,11 +1,11 @@
 # T1Stats
 
 Stats from old Tribes 1 games, read out of the demo recordings on [TribesArchive](https://tribesarchive.org/t1/) by
-[T1DemoStudio](https://github.com/shadoh420/T1DemoStuff).
+[T1DemoStudio](https://github.com/shadohT1/T1DemoStuff).
 
 ## Help sort out who's who
 
-**[Open the review page](https://shadoh420.github.io/T1Stats/)**: no account or install needed.
+**[Open the review page](https://shadohT1.github.io/T1Stats/)**: no account or install needed.
 
 Back in the day the same player often went by several names: with a clan tag, without one, spaced out differently,
 or with a new tag after switching clans. The computer grouped names that *might* be the same person, but it needs
